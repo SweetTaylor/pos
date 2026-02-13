@@ -1,7 +1,7 @@
 'use server'
 
 import { revalidatePath } from 'next/cache';
-import { createUser, getUsers, User } from '@/services/users';
+import { createUser, getUsers } from '@/services/users';
 import { writeJSON } from '@/services/storage';
 
 const USERS_FILE = 'users.json';
