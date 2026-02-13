@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ebae40d2-2995-4f1e-ac18-4bec95ffa9e3",
+    "items": [
+      {
+        "name": "test",
+        "category": "test",
+        "price": 100,
+        "stock": 3,
+        "image": "",
+        "id": "7a92c82e-5775-41ac-b763-9ef9648f842a",
+        "quantity": 1
+      }
+    ],
+    "total": 100,
+    "date": "2026-02-12T23:30:20.294Z",
+    "paymentMethod": "card"
+  }
+]

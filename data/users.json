@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Admin User",
+    "email": "admin@pos.com",
+    "passwordHash": "admin123",
+    "role": "admin",
+    "id": "fe581ab3-6c59-4c92-9f5c-d30c1480a518",
+    "createdAt": "2026-02-12T23:06:13.410Z"
+  }
+]
